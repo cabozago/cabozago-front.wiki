@@ -16,7 +16,3 @@ Welcome to the cabozago-front wiki!
 + 아이콘
   - 위치 마크 디자인 변경
   - 전체적인 아이콘 마크 디자인 변경(검색, 북마크, 전체보기, 캘린더 등)
-
-
-## > 02. 대략 전체 모습
-![page](https://user-images.githubusercontent.com/36789853/154054626-b13c5a34-26f3-41f7-8d93-d9800d03d8c7.jpg)
